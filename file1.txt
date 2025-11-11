@@ -1,2 +1,5 @@
 This is the git file
+
 This is next line for merge
+
+This is next in branch
