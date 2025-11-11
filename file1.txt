@@ -1,2 +1,2 @@
 This is the git file
-This is next
+This is next in branch
